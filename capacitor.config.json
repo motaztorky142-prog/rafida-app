@@ -1,6 +1,6 @@
 {
   "appId": "com.rafida.app",
-  "appName": "رافدة",
-  "webDir": ".",
+  "appName": "رفيدة",
+  "webDir": "www",
   "bundledWebRuntime": false
 }
